@@ -1,3 +1,5 @@
 from django.contrib import admin
+from .models import Muallif, Yozuv
 
-# Register your models here.
+admin.site.register(Muallif)
+admin.site.register(Yozuv)
