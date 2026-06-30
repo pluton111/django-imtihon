@@ -11,3 +11,6 @@ migrate esa makemigrations yaratgan faylni o’qiydi va ma’lumotlar bazasiga q
 ## codlar:
 python manage.py makemigrations
 python manage.py migrate
+
+# 8 mashq savollari javoblari:
+Agar ota obyekt o'chirilsa, unga bog'langan barcha obyektlar avtomatik ravishda o'chib ketadi
